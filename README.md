@@ -43,3 +43,5 @@ Add new papers under [`publications/`](publications/).
 ## Related projects
 
 - [qutis-cir-ingredients-database](https://github.com/codeordie-prog/qutis-cir-ingredients-database) — CIR-aligned ingredient data for skincare audits on melanin-rich skin
+- [Nova](https://github.com/codeordie-prog/Nova) — Qutis application codebase
+- [clawtis](https://github.com/codeordie-prog/clawtis) — OpenClaw plugin for Qutis agent integration
