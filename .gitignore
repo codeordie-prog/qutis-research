@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.env
+.env.*
+
+# Node
+node_modules/
+dist/
+.next/
+
+# OS & editors
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+.idea/
+.vscode/
+
+# Research artifacts (large / local-only)
+research/datasets/**
+!research/datasets/.gitkeep
+*.tmp
+~$*
+
+# Secrets
+*.pem
+*.key
+credentials.json
+secrets.json

@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+title: "A Unified Confidence Framework for Skincare Audits From Token Log-Probabilities to Decision Calibration"
+message: "If you use this work, please cite it using the following metadata."
+type: software
+authors:
+  - family-names: Ndeti
+    given-names: Kelvin
+    affiliation: Qutis Health
+repository-code: "https://github.com/codeordie-prog/qutis-research"
+url: "https://qutis-health.africa"
+date-released: 2026-12-07
+doi: 10.5281/zenodo.24920783
+license: CC-BY-4.0
+keywords:
+  - skincare audits
+  - confidence framework
+  - deep learning
+  - log-softmax
+  - dermatological imaging
+  - decision calibration
+  - open science
+abstract: >-
+  A unified mathematical framework for calibrating classification confidence in
+  automated skin health audits, using log-space representations and geometric
+  log-probability averages for escalation gating to human reviewers.
