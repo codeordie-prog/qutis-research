@@ -20,7 +20,7 @@ Research publications for **Qutis**: skincare audits and decision systems calibr
 | Title | Author | Year | Links |
 |-------|--------|------|-------|
 | *A Unified Confidence Framework for Skincare Audits: From Token Log-Probabilities to Decision Calibration* | Kelvin Ndeti | 2026 | [Zenodo](https://doi.org/10.5281/zenodo.24920783) · [PDF](publications/A_Unified_Confidence_Framework_for_Skincare_Audits_-_Kelvin_Ndeti.pdf) |
-| *Qutis Health System Architecture: Dual-Stream Redis Queues, Serverless Modal Inference, and Multi-Signal Rules Engine* (working draft v1.0) | Kelvin Ndeti | 2026 | [Zenodo](https://doi.org/10.5281/zenodo.25169736) · [PDF](publications/Qutis_Health_System_Architecture_Whitepaper.pdf) |
+| *Qutis Health System Architecture: Dual-Stream Redis Queues, Serverless Modal Inference, and Multi-Signal Rules Engine* (working draft v1.1, revised) | Kelvin Ndeti | 2026 | [Zenodo](https://doi.org/10.5281/zenodo.25181474) · [PDF](publications/Qutis_Health_System_Architecture_Whitepaper.pdf) |
 
 ### Confidence framework
 
@@ -33,8 +33,9 @@ Research publications for **Qutis**: skincare audits and decision systems calibr
 
 **Abstract (summary):** The distributed architecture of Qutis Health — Redis stream topology for conversational orchestration, decoupled MedGemma inference on Modal, CIR-backed rules engine, consent-gated specialist review, and multi-channel delivery (WhatsApp, Telegram, Agent API).
 
-- **DOI:** [10.5281/zenodo.25169736](https://doi.org/10.5281/zenodo.25169736)
-- **Local PDF:** [publications/Qutis_Health_System_Architecture_Whitepaper.pdf](publications/Qutis_Health_System_Architecture_Whitepaper.pdf)
+- **DOI (all versions):** [10.5281/zenodo.25169736](https://doi.org/10.5281/zenodo.25169736)
+- **This version (revised):** [10.5281/zenodo.25181474](https://doi.org/10.5281/zenodo.25181474)
+- **Local PDF:** [publications/Qutis_Health_System_Architecture_Whitepaper.pdf](publications/Qutis_Health_System_Architecture_Whitepaper.pdf) — mirror of the Zenodo release; download from Zenodo for the canonical corrected file.
 
 <p align="center">
   <img src="images/qutis-stream-topology.png" alt="Qutis Health stream topology (text turn, image-share turn, consent-gated specialist loop)" width="95%" />
@@ -63,8 +64,8 @@ Research publications for **Qutis**: skincare audits and decision systems calibr
   title        = {Qutis Health System Architecture: Dual-Stream Redis Queues, Serverless Modal Inference, and Multi-Signal Rules Engine},
   year         = {2026},
   publisher    = {Zenodo},
-  doi          = {10.5281/zenodo.25169736},
-  url          = {https://doi.org/10.5281/zenodo.25169736}
+  doi          = {10.5281/zenodo.25181474},
+  url          = {https://doi.org/10.5281/zenodo.25181474}
 }
 ```
 
