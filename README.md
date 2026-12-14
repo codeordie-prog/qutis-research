@@ -1,7 +1,7 @@
 # Qutis — Research
 
 [![DOI — Confidence framework](https://zenodo.org/badge/DOI/10.5281/zenodo.24920783.svg)](https://doi.org/10.5281/zenodo.24920783)
-[![DOI — System architecture](https://zenodo.org/badge/DOI/10.5281/zenodo.25169736.svg)](https://doi.org/10.5281/zenodo.25169736)
+[![DOI — System architecture](https://zenodo.org/badge/DOI/10.5281/zenodo.25181474.svg)](https://doi.org/10.5281/zenodo.25181474)
 
 Research publications for **Qutis**: skincare audits and decision systems calibrated for **Fitzpatrick IV–VI (melanin-rich) skin** — ingredient safety, routine design, concern review, and human-in-the-loop escalation when model confidence is low or risk is high.
 
@@ -33,8 +33,7 @@ Research publications for **Qutis**: skincare audits and decision systems calibr
 
 **Abstract (summary):** The distributed architecture of Qutis Health — Redis stream topology for conversational orchestration, decoupled MedGemma inference on Modal, CIR-backed rules engine, consent-gated specialist review, and multi-channel delivery (WhatsApp, Telegram, Agent API).
 
-- **DOI (all versions):** [10.5281/zenodo.25169736](https://doi.org/10.5281/zenodo.25169736)
-- **This version (revised):** [10.5281/zenodo.25181474](https://doi.org/10.5281/zenodo.25181474)
+- **DOI:** [10.5281/zenodo.25181474](https://doi.org/10.5281/zenodo.25181474)
 - **Local PDF:** [publications/Qutis_Health_System_Architecture_Whitepaper.pdf](publications/Qutis_Health_System_Architecture_Whitepaper.pdf) — mirror of the Zenodo release; download from Zenodo for the canonical corrected file.
 
 <p align="center">
