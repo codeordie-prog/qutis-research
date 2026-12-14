@@ -34,7 +34,7 @@ Research publications for **Qutis**: skincare audits and decision systems calibr
 **Abstract (summary):** The distributed architecture of Qutis Health — Redis stream topology for conversational orchestration, decoupled MedGemma inference on Modal, CIR-backed rules engine, consent-gated specialist review, and multi-channel delivery (WhatsApp, Telegram, Agent API).
 
 - **DOI:** [10.5281/zenodo.25181474](https://doi.org/10.5281/zenodo.25181474)
-- **Local PDF:** [publications/Qutis_Health_System_Architecture_Whitepaper.pdf](publications/Qutis_Health_System_Architecture_Whitepaper.pdf) — mirror of the Zenodo release; download from Zenodo for the canonical corrected file.
+- **PDF:** [publications/Qutis_Health_System_Architecture_Whitepaper.pdf](publications/Qutis_Health_System_Architecture_Whitepaper.pdf)
 
 <p align="center">
   <img src="images/qutis-stream-topology.png" alt="Qutis Health stream topology (text turn, image-share turn, consent-gated specialist loop)" width="95%" />
